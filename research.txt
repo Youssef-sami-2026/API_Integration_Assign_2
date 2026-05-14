@@ -1,0 +1,16 @@
+Project: API Integration Assignment
+Phase 1: API Testing and Research
+---------------------------------------
+API URL Tested: https://restcountries.com/v3.1/name/Palestine
+
+Response Status: 200 OK
+Data Format: JSON (Array of Objects)
+
+Key Fields to use in the project:
+1. name.common (Official common name)
+2. capital (Capital city array)
+3. population (Total population number)
+4. region (Continent)
+5. flags.svg (Link to the country's flag image)
+
+Conclusion: The API is stable, responsive, and contains all required fields for the assignment.
